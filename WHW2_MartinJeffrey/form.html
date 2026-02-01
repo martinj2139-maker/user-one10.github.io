@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Form</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+    }
+    form {
+        background-color: #e0f7fa;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 400px;
+        margin: auto;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    input[type="text"], select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+    textarea {
+        background-color: #fff3e0;
+        resize: vertical;
+    }
+    fieldset {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-top: 10px;
+    }
+    legend {
+        font-weight: bold;
+    }
+    .buttons {
+        margin-top: 15px;
+        display: flex;
+        justify-content: space-between;
+    }
+    input[type="submit"] {
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    input[type="reset"] {
+        background-color: #f44336;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    input[type="submit"]:hover {
+        background-color: #45a049;
+    }
+    input[type="reset"]:hover {
+        background-color: #d32f2f;
+    }
+</style>
+</head>
+<body>
+
+<h2>Event Feedback Form</h2>
+
+<form>
+    <!-- First Name -->
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname" required>
+
+    <!-- Last Name -->
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname" required>
+
+    <!-- Dropdown -->
+    <label for="topic">Favorite Event Topic:</label>
+    <select id="topic" name="topic">
+        <option value="music">Music</option>
+        <option value="art">Art</option>
+        <option value="technology">Technology</option>
+        <option value="sports">Sports</option>
+    </select>
+
+    <!-- Radio Buttons -->
+    <fieldset>
+        <legend>Rate Your Experience</legend>
+        <label><input type="radio" name="rating" value="excellent"> Excellent</label>
+        <label><input type="radio" name="rating" value="good"> Good</label>
+        <label><input type="radio" name="rating" value="average"> Average</label>
+        <label><input type="radio" name="rating" value="poor"> Poor</label>
+    </fieldset>
+
+    <!-- Comment Box -->
+    <label for="comments">Additional Comments:</label>
+    <textarea id="comments" name="comments" rows="4"></textarea>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </div>
+</form>
+
+</body>
+</html>
